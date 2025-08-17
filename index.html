@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>HACKED !!!</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&display=swap" rel="stylesheet" />
+<style>
+  * { box-sizing: border-box; }
+  html, body { height: 100%; }
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: black;
+    font-family: 'Orbitron', sans-serif;
+    color: white;
+    text-align: center;
+    background-image: url('https://cdn.discordapp.com/attachments/1314525715915472959/1406567617598066718/IMG_5536.png?ex=68a2efac&is=68a19e2c&hm=9e4280cf96166bc61c00492d24fa0de23700e5d1426e63731cc33e8ac84fb7db&');
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+  }
+  .overlay {
+    background-color: rgba(0,0,0,0.8);
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    padding: 20px;
+  }
+  .content {
+    width: min(900px, 92vw);
+    margin: 0 auto;
+  }
+  h1 {
+    font-size: clamp(2.2rem, 6vw, 4rem);
+    color: #fff;
+    text-shadow: 0 0 15px #fff;
+    margin: 0 0 12px;
+    letter-spacing: 2px;
+  }
+  p {
+    font-size: clamp(1rem, 2.5vw, 1.25rem);
+    margin: 8px 0;
+    opacity: 0.95;
+  }
+  .buttons {
+    margin: 16px 0 22px;
+  }
+  a.button {
+    display: inline-block;
+    padding: 10px 20px;
+    margin: 8px;
+    border: 1px solid #888;
+    background: rgba(0,0,0,0.6);
+    color: #fff;
+    text-decoration: none;
+    font-size: 1em;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform .12s ease, background .2s ease;
+  }
+  a.button:hover {
+    background: rgba(255,255,255,0.12);
+    transform: translateY(-1px);
+  }
+  audio {
+    display: none; /* إخفاء المشغل */
+  }
+</style>
+</head>
+<body>
+
+<div class="overlay">
+  <div class="content">
+    <h1>صلو على النبي</h1>
+    <p>7rb ?</p>
+    <p>حياكم الله اختصار دس 1asir.</p>
+    <p> 7rb.</p>
+
+    <div class="buttons">
+      <a href="#" class="button">user@ابو بسمه عم الجميع </a>
+      <a href="https://discord.gg/1asir" target="_blank" class="button">discord.gg/1asir</a>
+    </div>
+
+    <!-- صوت/أغنية -->
+    <audio id="bg-audio" preload="auto" autoplay loop>
+      <source src="https://cdn.discordapp.com/attachments/1314525715915472959/1406566615822237716/Desktop_2025.08.17_-_12.07.44.05_audio-extractor.net.mp3?ex=68a2eebd&is=68a19d3d&hm=022749d4333d1717f00605e952a9002f8e96399947a034686ff52da87beff5f8&" type="audio/mpeg">
+      متصفحك لا يدعم تشغيل الصوت.
+    </audio>
+
+  </div>
+</div>
+
+<script>
+  // محاولة التشغيل التلقائي
+  const audio = document.getElementById('bg-audio');
+  audio.play().catch(() => {
+    // بعض المتصفحات تمنع التشغيل التلقائي حتى الضغط أو التفاعل
+    document.addEventListener('click', () => audio.play(), { once: true });
+  });
+</script>
+
+</body>
+</html>
